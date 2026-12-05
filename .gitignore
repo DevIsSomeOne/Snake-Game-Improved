@@ -1,3 +1,23 @@
+# Executables and build artifacts
 *.exe
-*.dsym
+*.o
+*.out
+*.dSYM
+*.dll
 main
+game
+testing
+
+# IDE files
+.idea/
+.vscode/
+*.code-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Game-generated data
+highscore.dat
+leaderboard.dat
+leaderboard.txt
